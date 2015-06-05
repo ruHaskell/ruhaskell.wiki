@@ -6,9 +6,9 @@
 | 13:10—13:40 | **Haskell для питониста.** <br/> [Юрий Сыровецкий](https://github.com/cblp) | λ _ _ | 30
 | 13:50—14:30 | **Краткий экскурс в системы типов или как избежать дезинтеграции.** <br/> [Денис Редозубов](https://github.com/dredozubov) | λ λ _ | 40
 | 14:40—15:10 | **Ленивые вычисления: плюсы и минусы.** <br/> [Денис Шевченко](https://github.com/denisshevchenko) | λ _ _ | 30
-| 15:20—15:50 | **Анонимные записи в Haskell.** <br/> [Никита Волков](http://nikita-volkov.github.io/) | λ _ _
-| 16:00—16:45 | **Библиотека [csound-expression](https://github.com/anton-k/csound-expression): EDSL, музыка, FRP и многое другое.** <br/> [Антон Холомьёв](https://github.com/anton-k) | λ _ _ | 45
-| 17:00 | Афтепати, обсуждение в неформальной обстановке |
+| 15:20—16:00 | **Анонимные записи в Haskell.** <br/> [Никита Волков](http://nikita-volkov.github.io/) | λ _ _ | 40
+| 16:10—16:55 | **Библиотека [csound-expression](https://github.com/anton-k/csound-expression): EDSL, музыка, FRP и многое другое.** <br/> [Антон Холомьёв](https://github.com/anton-k) | λ _ _ | 45
+| 17:10 | Афтепати, обсуждение в неформальной обстановке |
 
 # Требования к докладам и докладчикам
 
