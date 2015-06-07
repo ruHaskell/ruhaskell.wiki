@@ -7,7 +7,7 @@
 | 13:50—14:30 | **Краткий экскурс в системы типов или как избежать дезинтеграции.** <br> [Денис Редозубов](https://github.com/dredozubov) | λ λ _ | 40
 | 14:40—15:20 | **Анонимные записи в Haskell.** <br> [Никита Волков](http://nikita-volkov.github.io/) | λ _ _ | 40
 | 15:30—16:00 | **Ленивые вычисления: плюсы и минусы.** <br> [Денис Шевченко](https://github.com/denisshevchenko) | λ _ _ | 30
-| 16:10—16:50 | **Cloud Haskell.** <br> [Александр Вершилов](https://github.com/qnikst) | λ λ _ _ | 40
+| 16:10—16:50 | **Cloud Haskell.** <br> [Александр Вершилов](https://github.com/qnikst) | λ λ _ | 40
 | 17:00—17:45 | **Библиотека [csound-expression](https://github.com/anton-k/csound-expression): EDSL, музыка, FRP и многое другое.** <br> [Антон Холомьёв](https://github.com/anton-k) | λ _ _ | 45
 | 18:00 | Афтепати, обсуждение в неформальной обстановке |
 
