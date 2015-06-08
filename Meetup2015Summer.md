@@ -6,11 +6,11 @@
 | 12:10—12:40 | **Haskell для питониста.** <br> [Юрий Сыровецкий](https://github.com/cblp) | λ _ _ | 30
 | 12:50—13:30 | **Краткий экскурс в системы типов или как избежать дезинтеграции.** <br> [Денис Редозубов](https://github.com/dredozubov) | λ λ _ | 40
 | 13:40—14:20 | **Анонимные записи в Haskell.** <br> [Никита Волков](http://nikita-volkov.github.io/) | λ _ _ | 40
-| 14:30—15:30 | Обед в [местных кафе и ресторанах](https://maps.yandex.ru/?um=14KWsr4gnSTHej_izSQNwRWYc9n06yOl&l=map)
+| 14:30—15:30 | Антракт. Обед в [местных кафе и ресторанах](https://maps.yandex.ru/?um=14KWsr4gnSTHej_izSQNwRWYc9n06yOl&l=map)
 | 15:30—16:00 | **Ленивые вычисления: плюсы и минусы.** <br> [Денис Шевченко](https://github.com/denisshevchenko) | λ _ _ | 30
 | 16:10—16:50 | **Cloud Haskell.** <br> [Александр Вершилов](https://github.com/qnikst) | λ λ _ | 40
 | 17:00—17:45 | **Библиотека [csound-expression](https://github.com/anton-k/csound-expression): EDSL, музыка, FRP и многое другое.** <br> [Антон Холомьёв](https://github.com/anton-k) | λ _ _ | 45
-| 18:00 | Афтепати, обсуждение в неформальной обстановке в [местных кафе и ресторанах](https://maps.yandex.ru/?um=14KWsr4gnSTHej_izSQNwRWYc9n06yOl&l=map) (возможно, выберем одно конкретное)
+| 18:00 | Афтепати. Обсуждение в неформальной обстановке в [местных кафе и ресторанах](https://maps.yandex.ru/?um=14KWsr4gnSTHej_izSQNwRWYc9n06yOl&l=map) (возможно, выберем одно конкретное)
 
 # Требования к докладам и докладчикам
 
