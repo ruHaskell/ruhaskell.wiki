@@ -31,7 +31,7 @@
 Авторы докладов любезно выложили материалы своих презентаций в онлайн.
 
 1. Юра Сыровецкий: https://github.com/cblp/python5/tree/master/show/ (склонировать и смотреть в браузере)
-2. Денис Редозубов: 
+2. Денис Редозубов: https://www.dropbox.com/s/37l2pa2yek9qssm/TS-ruhaskell.ru.pdf
 3. Никита Волков: 
 4. Денис Шевченко: http://denisshevchenko.github.io/meetup2015lazy/
 5. Александр Вершилов: https://github.com/qnikst/haskell-fun/blob/master/talks/cloud-haskell/talk.pdf
