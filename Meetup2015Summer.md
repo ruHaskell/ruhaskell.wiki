@@ -35,4 +35,4 @@
 3. Никита Волков: 
 4. Денис Шевченко: http://denisshevchenko.github.io/meetup2015lazy/
 5. Александр Вершилов: https://github.com/qnikst/haskell-fun/blob/master/talks/cloud-haskell/talk.pdf
-6. Антон Холомьёв: 
+6. Антон Холомьёв: https://github.com/anton-k/talks/blob/master/anton-k-slides-csound-expression-ru.pdf
