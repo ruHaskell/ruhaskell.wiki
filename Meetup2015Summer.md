@@ -32,7 +32,7 @@
 
 1. Юра Сыровецкий: https://github.com/cblp/python5/tree/master/show/ (склонировать и смотреть в браузере)
 2. Денис Редозубов: https://www.dropbox.com/s/37l2pa2yek9qssm/TS-ruhaskell.ru.pdf
-3. Никита Волков: 
+3. Никита Волков: https://dl.dropboxusercontent.com/u/34793919/2015%20Yandex%20Talk%20on%20Anonymous%20Records.odp
 4. Денис Шевченко: http://denisshevchenko.github.io/meetup2015lazy/
 5. Александр Вершилов: https://github.com/qnikst/haskell-fun/blob/master/talks/cloud-haskell/talk.pdf
 6. Антон Холомьёв: https://github.com/anton-k/talks/blob/master/anton-k-slides-csound-expression-ru.pdf
