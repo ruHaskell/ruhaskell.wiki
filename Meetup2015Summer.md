@@ -36,3 +36,7 @@
 4. Денис Шевченко: http://denisshevchenko.github.io/meetup2015lazy/
 5. Александр Вершилов: https://github.com/qnikst/haskell-fun/blob/master/talks/cloud-haskell/talk.pdf
 6. Антон Холомьёв: https://github.com/anton-k/talks/blob/master/anton-k-slides-csound-expression-ru.pdf
+
+# Видео
+
+Каждому докладу соответствует отдельное видео со слайдами. Ссылки на видео представлены здесь: http://ruhaskell.org/posts/events/2015/07/01/meet-up-summer-2015-videos.html.
