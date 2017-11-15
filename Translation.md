@@ -8,9 +8,10 @@
 | applicative | аппликативный |
 | arrow | стрелка |
 | bifunctor | бифунктор |
-| boxed | ??? |
+| boxed | упакованный |
 | category | категория |
 | class | класс |
+| closure | замыкание |
 | coerce | приводить |
 | coercion | приведение |
 | constraint | ограничение |
@@ -23,7 +24,7 @@
 | fixed point | неподвижная точка |
 | fold | свёртка |
 | foldable | сворачиваемый |
-| force | принудить (???) |
+| force | принудить, претворить (???) |
 | foreign | ??? |
 | free monad | свободная монада |
 | freer monad | монада посвободнее (???) |
