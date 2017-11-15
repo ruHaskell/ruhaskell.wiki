@@ -35,13 +35,12 @@
 | identity function, morphism | тождественное преобразование |
 | inhabit | населять |
 | instance | экземпляр |
-| instantiated | ??? |
+| instantiated (`fmap` instantiated for `Maybe`) | ??? |
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
 | lazy evaluation | ленивое вычисление |
 | lens | линза |
-| levity | ??? |
 | map | отображение |
 | monad | монада |
 | monoid | моноид |
@@ -61,7 +60,7 @@
 | qualified import | квалифицированный импорт |
 | record | запись |
 | referential transparency | ссылочная прозрачность |
-| resolver | ??? |
+| resolver | решатель (???) |
 | row polymorphism | рядный полиморфизм |
 | semigroup | полугруппа |
 | strict evaluation | строгое вычисление |
