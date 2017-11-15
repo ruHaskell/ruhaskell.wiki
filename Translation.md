@@ -39,7 +39,7 @@
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
 | guard (in a pattern match) | предохранитель [vilch2015] |
 | identity (element) | нейтральный элемент |
-| identity function, morphism | тождественное преобразование |
+| identity function, morphism | тождественное преобразование; функция эквивалентности [vilch2015] |
 | inhabit | населять |
 | instance | экземпляр [vilch2015] |
 | instantiated (`fmap` instantiated for `Maybe`) | ??? |
