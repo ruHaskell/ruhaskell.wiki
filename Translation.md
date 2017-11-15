@@ -58,6 +58,7 @@
 | prism | призма |
 | product type | тип-произведение |
 | profunctor | профунктор |
+| qualified import | квалифицированный импорт |
 | record | запись |
 | referential transparency | ссылочная прозрачность |
 | resolver | ??? |
