@@ -5,6 +5,7 @@
 | ad hoc polymorphism | ad hoc полиморфизм |
 | aldebraic data type, ADT | алгебраический тип данных, АТД |
 | applicative | аппликативный |
+| arrow | стрелка |
 | bifunctor | бифунктор |
 | category | категория |
 | class | класс |
