@@ -28,6 +28,7 @@
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
+| lazy evaluation | ленивые вычисления |
 | lens | линза |
 | map | отображение |
 | monad | монада |
@@ -44,8 +45,10 @@
 | prism | призма |
 | profunctor | профунктор |
 | record | запись |
+| referential transparency | ссылочная прозрачность |
 | row polymorphism | рядный полиморфизм |
 | semigroup | полугруппа |
+| strict evaluation | строгие вычисления |
 | strong typing | сильная типизация |
 | subtyping | подтипизация |
 | thunk | задумка |
