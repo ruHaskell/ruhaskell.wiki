@@ -8,6 +8,7 @@
 | applicative | аппликативный |
 | arrow | стрелка |
 | bifunctor | бифунктор |
+| boxed | ??? |
 | category | категория |
 | class | класс |
 | coerce | приводить |
@@ -39,6 +40,7 @@
 | kind | род |
 | lazy evaluation | ленивое вычисление |
 | lens | линза |
+| levity | ??? |
 | map | отображение |
 | monad | монада |
 | monoid | моноид |
