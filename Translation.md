@@ -49,6 +49,7 @@
 | partial | частичный |
 | polymorphism | полиморфизм |
 | prism | призма |
+| product type | тип-произведение |
 | profunctor | профунктор |
 | record | запись |
 | referential transparency | ссылочная прозрачность |
@@ -58,6 +59,8 @@
 | strict evaluation | строгое вычисление |
 | strong typing | сильная типизация |
 | subtyping | подтипизация |
+| sum type | тип-сумма |
+| tagged union | помеченное объединение |
 | thunk | задумка |
 | total function | тотальная, всюду определённая функция |
 | total order | полный порядок |
