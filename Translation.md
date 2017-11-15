@@ -25,6 +25,7 @@
 | identity (element) | нейтральный элемент |
 | identity function, morphism | тождественное преобразование |
 | instance | экземпляр |
+| inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
 | lens | линза |
