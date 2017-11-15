@@ -55,5 +55,5 @@
 | Haskell Curry | Хаскелл Карри |
 | Michael Snoyman | Майкл Снойман |
 | Miran Lipovača | Миран Липовача |
-| Moses Schönfinkel | Моисей Эльевич Шейнфинкель |
 | William Alvin Howard | Уильям Ховард |
+| Моисей Эльевич Шейнфинкель | Moses Schönfinkel |
