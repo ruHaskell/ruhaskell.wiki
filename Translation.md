@@ -10,6 +10,8 @@
 | bifunctor | бифунктор |
 | category | категория |
 | class | класс |
+| coerce | приводить |
+| coercion | приведение |
 | contravariant | контравариантный |
 | covariant | ковариантный |
 | currying | каррирование |
