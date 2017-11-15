@@ -30,7 +30,7 @@
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
-| lazy evaluation | ленивые вычисления |
+| lazy evaluation | ленивое вычисление |
 | lens | линза |
 | map | отображение |
 | monad | монада |
@@ -50,7 +50,7 @@
 | referential transparency | ссылочная прозрачность |
 | row polymorphism | рядный полиморфизм |
 | semigroup | полугруппа |
-| strict evaluation | строгие вычисления |
+| strict evaluation | строгое вычисление |
 | strong typing | сильная типизация |
 | subtyping | подтипизация |
 | thunk | задумка |
@@ -60,8 +60,8 @@
 | traversal | проход |
 | traverse | проходить |
 | type class | класс типов |
-| type synonym | синоним типа |
 | type family | семья типов |
+| type synonym | синоним типа |
 | unification | унификация |
 
 ## Персоналии
