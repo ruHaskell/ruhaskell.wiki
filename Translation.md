@@ -20,6 +20,7 @@
 | foldable | сворачиваемый |
 | force | принудить (???) |
 | free monad | свободная монада |
+| freer monad | монада посвободнее (???) |
 | function application | применение функции |
 | functor | функтор |
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
@@ -48,6 +49,7 @@
 | profunctor | профунктор |
 | record | запись |
 | referential transparency | ссылочная прозрачность |
+| resolver | ??? |
 | row polymorphism | рядный полиморфизм |
 | semigroup | полугруппа |
 | strict evaluation | строгое вычисление |
