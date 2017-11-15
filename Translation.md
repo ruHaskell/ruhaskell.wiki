@@ -15,6 +15,8 @@
 | free monad | свободная монада |
 | functor | функтор |
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
+| identity | нейтральный элемент |
+| identity function, morphism | тождественное преобразование |
 | instance | экземпляр |
 | kind | род |
 | lens | линза |
