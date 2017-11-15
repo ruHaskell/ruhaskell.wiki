@@ -1,6 +1,6 @@
 ## Термины
 
-| Оригинал | Перевод |
+| Иностранное | Русское |
 |---|---|
 | ad hoc polymorphism | ad hoc полиморфизм |
 | aldebraic data type, ADT | алгебраический тип данных, АТД |
@@ -66,7 +66,7 @@
 
 ## Персоналии
 
-| Оригинал | Перевод |
+| Иностранное | Русское |
 |---|---|
 | Alejandro Serrano Mena | Алехандро Серано Мена |
 | Bartosz Milewski | Бартош Милевски |
@@ -75,5 +75,5 @@
 | Haskell Curry | Хаскелл Карри |
 | Michael Snoyman | Майкл Снойман |
 | Miran Lipovača | Миран Липовача |
+| Moses Schönfinkel | Моисей Эльевич Шейнфинкель |
 | William Alvin Howard | Уильям Ховард |
-| Моисей Эльевич Шейнфинкель | Moses Schönfinkel |
