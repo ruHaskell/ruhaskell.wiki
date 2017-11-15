@@ -37,7 +37,7 @@
 | record | запись |
 | row polymorphism | рядный полиморфизм |
 | semigroup | полугруппа |
-| strong typing | сильная типизаци |
+| strong typing | сильная типизация |
 | subtyping | подтипизация |
 | thunk | задумка |
 | total function | тотальная, всюду определённая функция |
