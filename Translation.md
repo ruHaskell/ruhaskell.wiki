@@ -6,6 +6,7 @@
 | aldebraic data type, ADT | алгебраический тип данных, АТД |
 | applicative | аппликативный |
 | bifunctor | бифунктор |
+| category | категория |
 | class | класс |
 | contravariant | контравариантный |
 | covariant | ковариантный |
