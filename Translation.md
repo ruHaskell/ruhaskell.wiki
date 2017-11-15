@@ -1,3 +1,5 @@
+## Термины
+
 | Оригинал | Перевод |
 |---|---|
 | ad hoc polymorphism | ad hoc полиморфизм |
@@ -7,6 +9,7 @@
 | class | класс |
 | contravariant | контравариантный |
 | covariant | ковариантный |
+| currying | каррирование |
 | fold | свёртка |
 | foldable | сворачиваемый |
 | free monad | свободная монада |
@@ -24,6 +27,7 @@
 | optic | оптика, оптический |
 | package | пакет |
 | parametric polymorphism | параметрический полиморфизм |
+| partial | частичный |
 | polymorphism | полиморфизм |
 | prism | призма |
 | record | запись |
@@ -32,7 +36,23 @@
 | strong typing | сильная типизаци |
 | subtyping | подтипизация |
 | thunk | задумка |
+| total function | тотальная, всюду определённая функция |
+| total order | полный порядок |
 | traversable | проходимый |
 | traversal | проход |
 | traverse | проходить |
 | type class | класс типов |
+
+## Персоналии
+
+| Оригинал | Перевод |
+|---|---|
+| Alejandro Serrano Mena | Алехандро Серано Мена |
+| Bartosz Milewski | Бартош Милевски |
+| Edward Kmett | Эдвард Кметт |
+| Gabriel Gonzalez | Габриэль Гонсалес |
+| Haskell Curry | Хаскелл Карри |
+| Michael Snoyman | Майкл Снойман |
+| Miran Lipovača | Миран Липовача |
+| Moses Schönfinkel | Моисей Эльевич Шейнфинкель |
+| William Alvin Howard | Уильям Ховард |
