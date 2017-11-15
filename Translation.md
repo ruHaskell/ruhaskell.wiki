@@ -8,6 +8,7 @@
 | applicative | аппликативный |
 | arrow | стрелка |
 | bifunctor | бифунктор |
+| bind | привязка [vilch2015] |
 | boxed | упакованный |
 | category | категория |
 | class | класс |
@@ -21,11 +22,12 @@
 | covariant | ковариантный |
 | currying | каррирование |
 | data type | тип данных |
+| derive instance | извлечь экземпляр [vilch2015] |
 | dual | двойственный |
 | equational reasoning | эквациональное рассуждение [brag2] |
 | fixed point | неподвижная точка |
 | fold | свёртка |
-| foldable | сворачиваемый |
+| foldable | свёртываемый [vilch2015] |
 | force a thunk | интерпретировать задумку [brag1], вычислить переходник [vilch2015] |
 | force an evaluation | ??? |
 | foreign | заграничный (???) |
@@ -37,7 +39,7 @@
 | identity (element) | нейтральный элемент |
 | identity function, morphism | тождественное преобразование |
 | inhabit | населять |
-| instance | экземпляр |
+| instance | экземпляр [vilch2015] |
 | instantiated (`fmap` instantiated for `Maybe`) | ??? |
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
@@ -80,9 +82,9 @@
 | total function | тотальная, всюду определённая функция |
 | total order | полный порядок |
 | traversable | проходимый |
-| traversal | проход |
+| traversal | обход, проход |
 | traverse | проходить |
-| type class | класс типов |
+| type class | класс типов [vilch2015] |
 | type family | семейство типов [vilch2015] |
 | type synonym | синоним типа |
 | unification | унификация |
@@ -105,7 +107,8 @@
 
 ## Источники
 
-* **vilch2015**: Изучаем Haskell. Алехандро Серано Мена. Перевод: Н. Вильчинский.
+* **vilch2015**: Изучаем Haskell. Алехандро Серано Мена.
+  Перевод: Н. Вильчинский.
 * **brag1**: Введение в теорию языков программирования.
   Жиль Довек, Жан-Жак Леви.
   Перевод: Виталий Николаевич Брагилевский, Артём Михайлович Пеленицын.
