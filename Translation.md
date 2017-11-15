@@ -11,6 +11,7 @@
 | contravariant | контравариантный |
 | covariant | ковариантный |
 | currying | каррирование |
+| fixed point | неподвижная точка |
 | fold | свёртка |
 | foldable | сворачиваемый |
 | free monad | свободная монада |
