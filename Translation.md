@@ -3,7 +3,8 @@
 | applicative | аппликативный |
 | fold | свёртка |
 | foldable | сворачиваемый |
-| functor | функтор |
+| free monad | свободная монада |
+| functor | фунтор |
 | lens | линза |
 | monad | монада |
 | optic | оптика, оптический |
