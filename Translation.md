@@ -13,6 +13,7 @@
 | contravariant | контравариантный |
 | covariant | ковариантный |
 | currying | каррирование |
+| data type | тип данных |
 | dual | двойственный |
 | fixed point | неподвижная точка |
 | fold | свёртка |
