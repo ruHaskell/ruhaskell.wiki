@@ -91,6 +91,8 @@
 | Michael Snoyman | Майкл Снойман |
 | Miran Lipovača | Миран Липовача |
 | Moses Schönfinkel | Моисей Эльевич Шейнфинкель |
+| Per Martin-Löf | Пер Мартин-Лёф |
+| Richard Eisenberg | Ричард Айзенберг |
 | William Alvin Howard | Уильям Ховард |
 
 ## Источники
