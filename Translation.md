@@ -31,6 +31,7 @@
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
 | identity (element) | нейтральный элемент |
 | identity function, morphism | тождественное преобразование |
+| inhabit | населять |
 | instance | экземпляр |
 | instantiated | ??? |
 | inverse (element) | обратный элемент |
