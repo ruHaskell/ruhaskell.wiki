@@ -11,6 +11,7 @@
 | contravariant | контравариантный |
 | covariant | ковариантный |
 | currying | каррирование |
+| dual | двойственный |
 | fixed point | неподвижная точка |
 | fold | свёртка |
 | foldable | сворачиваемый |
@@ -36,6 +37,7 @@
 | partial | частичный |
 | polymorphism | полиморфизм |
 | prism | призма |
+| profunctor | профунктор |
 | record | запись |
 | row polymorphism | рядный полиморфизм |
 | semigroup | полугруппа |
