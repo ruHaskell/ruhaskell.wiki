@@ -45,6 +45,7 @@
 | monad | монада |
 | monoid | моноид |
 | morphism | морфизм |
+| mutable, immutable | изменяемый, неизменяемый |
 | natural mapping | естественное отображение |
 | natural number | натуральное число |
 | natural transformation | естественное преобразование |
