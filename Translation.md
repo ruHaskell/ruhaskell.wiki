@@ -6,7 +6,7 @@
 | fold | свёртка |
 | foldable | сворачиваемый |
 | free monad | свободная монада |
-| functor | фунтор |
+| functor | функтор |
 | lens | линза |
 | map | отображение |
 | monad | монада |
