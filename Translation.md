@@ -23,6 +23,7 @@
 | monoid | моноид |
 | morphism | морфизм |
 | natural mapping | естественное отображение |
+| natural transformation | естественное преобразование |
 | natural number | натуральное число |
 | optic | оптика, оптический |
 | package | пакет |
