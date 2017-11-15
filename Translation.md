@@ -12,11 +12,13 @@
 | class | класс |
 | coerce | приводить |
 | coercion | приведение |
+| constraint | ограничение |
 | contravariant | контравариантный |
 | covariant | ковариантный |
 | currying | каррирование |
 | data type | тип данных |
 | dual | двойственный |
+| equational reasoning | суждение уравнениями (???) |
 | fixed point | неподвижная точка |
 | fold | свёртка |
 | foldable | сворачиваемый |
