@@ -54,6 +54,8 @@
 | traversal | проход |
 | traverse | проходить |
 | type class | класс типов |
+| type synonym | синоним типа |
+| type family | семья типов |
 | unification | унификация |
 
 ## Персоналии
