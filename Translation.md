@@ -4,6 +4,7 @@
 |---|---|
 | ad hoc polymorphism | ad hoc полиморфизм |
 | aldebraic data type, ADT | алгебраический тип данных, АТД |
+| alias | псевдоним |
 | applicative | аппликативный |
 | arrow | стрелка |
 | bifunctor | бифунктор |
