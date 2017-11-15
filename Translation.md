@@ -18,6 +18,7 @@
 | fixed point | неподвижная точка |
 | fold | свёртка |
 | foldable | сворачиваемый |
+| force | принудить (???) |
 | free monad | свободная монада |
 | function application | применение функции |
 | functor | функтор |
@@ -25,6 +26,7 @@
 | identity (element) | нейтральный элемент |
 | identity function, morphism | тождественное преобразование |
 | instance | экземпляр |
+| instantiated | ??? |
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
@@ -35,8 +37,8 @@
 | monoid | моноид |
 | morphism | морфизм |
 | natural mapping | естественное отображение |
-| natural transformation | естественное преобразование |
 | natural number | натуральное число |
+| natural transformation | естественное преобразование |
 | optic | оптика, оптический |
 | package | пакет |
 | parametric polymorphism | параметрический полиморфизм |
