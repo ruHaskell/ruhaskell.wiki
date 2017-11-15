@@ -19,6 +19,7 @@
 | fold | свёртка |
 | foldable | сворачиваемый |
 | force | принудить (???) |
+| foreign | ??? |
 | free monad | свободная монада |
 | freer monad | монада посвободнее (???) |
 | function application | применение функции |
