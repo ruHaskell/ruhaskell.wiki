@@ -13,6 +13,7 @@
 | fold | свёртка |
 | foldable | сворачиваемый |
 | free monad | свободная монада |
+| function application | применение функции |
 | functor | функтор |
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
 | identity | нейтральный элемент |
