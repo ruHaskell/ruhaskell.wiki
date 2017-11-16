@@ -70,6 +70,7 @@
 | pattern matching | сопоставление с образцом [Виль15] |
 | point-free style | бесточечный стиль [Виль15] |
 | polymorphism | полиморфизм |
+| prelude | прелюдия |
 | prism | призма |
 | product type | тип-произведение |
 | profunctor | профунктор |
