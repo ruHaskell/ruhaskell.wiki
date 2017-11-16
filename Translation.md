@@ -2,34 +2,34 @@
 
 | Иностранное | Русское |
 |---|---|
-| ad hoc polymorphism | специализированный полиморфизм [bron1]; специальный полиморфизм [vilch2015] |
+| ad hoc polymorphism | специализированный полиморфизм [bron1]; специальный полиморфизм [vil15] |
 | aldebraic data type, ADT | алгебраический тип данных, АТД |
 | alias | псевдоним |
 | applicative | аппликативный |
 | arrow | стрелка |
 | bifunctor | бифунктор |
-| bind | привязка [vilch2015] |
+| bind | привязка [vil15] |
 | boxed | упакованный |
 | category | категория |
-| class | класс [vilch2015] |
-| closure | замыкание [vilch2015] |
+| class | класс [vil15] |
+| closure | замыкание [vil15] |
 | coerce | приводить |
 | coercion | приведение |
-| concurrency | одновременность [vilch2015] |
+| concurrency | одновременность [vil15] |
 | constraint | ограничение |
 | contravariant | контравариантный |
-| cost center | центр затрат [vilch2015] |
+| cost center | центр затрат [vil15] |
 | covariant | ковариантный |
 | currying | каррирование |
-| default definition | определение, предлагаемое по умолчанию [vilch2015] |
+| default definition | определение, предлагаемое по умолчанию [vil15] |
 | data type | тип данных |
-| derive instance | извлечь экземпляр [vilch2015] |
+| derive instance | извлечь экземпляр [vil15] |
 | dual | двойственный |
-| equational reasoning | эквациональное рассуждение [brag2, vilch2015] |
+| equational reasoning | эквациональное рассуждение [brag2, vil15] |
 | fixed point | неподвижная точка |
-| fold, unfold | свёртка, развёртка [vilch2015] |
-| foldable | свёртываемый [vilch2015] |
-| force a thunk | интерпретировать задумку [brag1]; вычислить переходник [vilch2015] |
+| fold, unfold | свёртка, развёртка [vil15] |
+| foldable | свёртываемый [vil15] |
+| force a thunk | интерпретировать задумку [brag1]; вычислить переходник [vil15] |
 | force an evaluation | ??? |
 | foreign | заграничный (???) |
 | free monad | свободная монада |
@@ -37,21 +37,21 @@
 | function application | применение функции |
 | functor | функтор |
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
-| guard (in a pattern match) | предохранитель [vilch2015] |
+| guard (in a pattern match) | предохранитель [vil15] |
 | identity (element) | нейтральный элемент |
-| identity function, morphism | тождественное преобразование; функция эквивалентности [vilch2015] |
+| identity function, morphism | тождественное преобразование; функция эквивалентности [vil15] |
 | inhabit | населять |
-| instance | экземпляр [vilch2015] |
+| instance | экземпляр [vil15] |
 | instantiated (`fmap` instantiated for `Maybe`) | ??? |
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
 | lazy evaluation | ленивое вычисление |
 | lens | линза |
-| list comprehension and specifiers | формирователь списка и спецификаторы [vilch2015] |
-| map | проекция [vilch2015]; отображение |
+| list comprehension and specifiers | формирователь списка и спецификаторы [vil15] |
+| map | проекция [vil15]; отображение |
 | monad | монада |
-| monad transformer | монадический преобразователь [vilch2015]; монадный трансформер |
+| monad transformer | монадический преобразователь [vil15]; монадный трансформер |
 | monoid | моноид |
 | morphism | морфизм |
 | mutable, immutable | изменяемый, неизменяемый |
@@ -60,48 +60,48 @@
 | natural transformation | естественное преобразование |
 | optic | оптика, оптический |
 | package | пакет |
-| parallelism | параллелизм [vilch2015] |
-| parametric polymorphism | параметрический полиморфизм [vilch2015] |
+| parallelism | параллелизм [vil15] |
+| parametric polymorphism | параметрический полиморфизм [vil15] |
 | partial | частичный |
-| pattern matching | сопоставление с образцом [vilch2015] |
-| point-free style | бесточечный стиль [vilch2015] |
+| pattern matching | сопоставление с образцом [vil15] |
+| point-free style | бесточечный стиль [vil15] |
 | polymorphism | полиморфизм |
 | prism | призма |
 | product type | тип-произведение |
 | profunctor | профунктор |
-| promotion (of a type) | продвижение (типа) [vilch2015] |
-| qualified import | импорт с квалификацией [vilch2015] |
-| record | запись [vilch2015] |
-| record puns | уплотнение записей [vilch2015] |
+| promotion (of a type) | продвижение (типа) [vil15] |
+| qualified import | импорт с квалификацией [vil15] |
+| record | запись [vil15] |
+| record puns | уплотнение записей [vil15] |
 | referential transparency | ссылочная прозрачность |
-| refutable, irrefutable pattern | ???, бесспорный образец [vilch2015] |
+| refutable, irrefutable pattern | ???, бесспорный образец [vil15] |
 | resolver | решатель (???) |
 | row polymorphism | рядный полиморфизм |
-| section (частичное применение оператора) | секция [vilch2015]; сечение |
+| section (частичное применение оператора) | секция [vil15]; сечение |
 | semigroup | полугруппа |
-| smart constructor | интеллектуальный конструктор [vilch2015]; умный конструктор |
+| smart constructor | интеллектуальный конструктор [vil15]; умный конструктор |
 | strict evaluation | строгое вычисление |
 | strong typing | сильная типизация |
 | subtyping | подтипизация |
 | sum type | тип-сумма |
 | tagged union | помеченное объединение |
-| thunk | задумка [brag1]; переходник [vilch2015] |
+| thunk | задумка [brag1]; переходник [vil15] |
 | total function | тотальная; всюду определённая функция |
 | total order | полный порядок |
 | traversable | проходимый |
 | traversal | обход; проход |
 | traverse | проходить |
-| type class | класс типов [vilch2015] |
-| type family | семейство типов [vilch2015] |
+| type class | класс типов [vil15] |
+| type family | семейство типов [vil15] |
 | type synonym | синоним типа |
 | unification | унификация |
-| view pattern | отображаемый образец [vilch2015] |
+| view pattern | отображаемый образец [vil15] |
 
 ## Персоналии
 
 | Иностранное | Русское |
 |---|---|
-| Alejandro Serrano Mena | Алехандро Серано Мена [vilch2015] |
+| Alejandro Serrano Mena | Алехандро Серано Мена [vil15] |
 | Bartosz Milewski | Бартош Милевски |
 | Edward Kmett | Эдвард Кметт |
 | Gabriel Gonzalez | Габриэль Гонсалес |
@@ -115,7 +115,7 @@
 
 ## Источники
 
-* **vilch2015**: Изучаем Haskell. Алехандро Серано Мена.
+* **vil15**: Изучаем Haskell. Алехандро Серано Мена.
   Перевод: Н. Вильчинский.
 * **brag1**: Введение в теорию языков программирования.
   Жиль Довек, Жан-Жак Леви.
