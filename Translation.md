@@ -27,7 +27,7 @@
 | currying | каррирование |
 | default definition | определение, предлагаемое по умолчанию [Виль15] |
 | data type | тип данных |
-| derive instance | извлечь экземпляр [Виль15] |
+| derive (an instance) | извлечь [Виль15]; вывести |
 | dual | дуальный |
 | equational reasoning | эквациональное рассуждение [Браг13, Виль15] |
 | fixed point | неподвижная точка |
@@ -45,8 +45,8 @@
 | identity (element) | нейтральный элемент |
 | identity function, morphism | тождественное преобразование; функция эквивалентности [Виль15] |
 | inhabit | населять |
-| instance | экземпляр [Виль15] |
-| instantiated (`fmap` instantiated for `Maybe`) | ??? |
+| instance | экземпляр [Виль15]; реализация |
+| instantiated (`fmap` instantiated for `Maybe`) | реализованный |
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
 | kind | род |
