@@ -24,7 +24,7 @@
 | default definition | определение, предлагаемое по умолчанию [vil15] |
 | data type | тип данных |
 | derive instance | извлечь экземпляр [vil15] |
-| dual | двойственный |
+| dual | двойственный, дуальный |
 | equational reasoning | эквациональное рассуждение [brag13, vil15] |
 | fixed point | неподвижная точка |
 | fold, unfold | свёртка, развёртка [vil15] |
