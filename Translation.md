@@ -81,7 +81,7 @@
 | referential transparency | ссылочная прозрачность |
 | refutable, irrefutable pattern | ???, бесспорный образец [Виль15] |
 | resolver | решатель (???) |
-| row polymorphism | рядный полиморфизм |
+| row (polymorphism) | строчный [Брон14]; рядный |
 | section (частичное применение оператора) | секция [Виль15]; сечение |
 | semigroup | полугруппа |
 | smart constructor | интеллектуальный конструктор [Виль15]; умный конструктор |
