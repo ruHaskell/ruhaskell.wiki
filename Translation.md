@@ -6,7 +6,7 @@
 
 | Иностранное | Русское |
 |---|---|
-| ad hoc polymorphism | специализированный полиморфизм [Брон14]; специальный полиморфизм [Виль15] |
+| ad hoc (polymorphism) | специализированный [Брон14]; специальный [Виль15] |
 | aldebraic data type, ADT | алгебраический тип данных, АТД |
 | alias | псевдоним |
 | applicative | аппликативный |
@@ -34,10 +34,10 @@
 | fold, unfold | свёртка, развёртка [Виль15] |
 | foldable | свёртываемый [Виль15] |
 | force a thunk | интерпретировать задумку [Браг16]; вычислить переходник [Виль15] |
-| force an evaluation | ??? |
-| foreign | заграничный (???) |
+| force an evaluation | форсировать вычисление |
+| foreign | внешний, заграничный |
 | free monad | свободная монада |
-| freer monad | монада посвободнее (???) |
+| freer monad | монада посвободнее |
 | function application | применение функции |
 | functor | функтор |
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
@@ -80,7 +80,7 @@
 | record puns | уплотнение записей [Виль15] |
 | referential transparency | ссылочная прозрачность |
 | refutable, irrefutable pattern | ???, бесспорный образец [Виль15] |
-| resolver | решатель (???) |
+| resolver | решатель |
 | row (polymorphism) | строчный [Брон14]; рядный |
 | section (частичное применение оператора) | секция [Виль15]; сечение |
 | semigroup | полугруппа |
