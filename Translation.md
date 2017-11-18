@@ -41,7 +41,7 @@
 | function application | применение функции |
 | functor | функтор |
 | generalized algebraic data type, GADT | обобщённый алгебраический тип данных, ОАТД |
-| guard (in a pattern match) | предохранитель [Виль15] |
+| guard (in a pattern match) | предохранитель [Виль15]; охранное выражение |
 | identity (element) | нейтральный элемент |
 | identity function, morphism | тождественное преобразование; функция эквивалентности [Виль15] |
 | inhabit | населять |
