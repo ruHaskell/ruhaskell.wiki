@@ -7,6 +7,8 @@
 - [Emacs](#emacs)
 - [Intellij Idea](#intellij-idea)
 - [VisualStudio Code](#visualstudio-code)
+- [Vim](#vim)
+- [NeoVim](#neovim)
 
 ## Atom
 
@@ -53,6 +55,17 @@
   - [Haskero](https://marketplace.visualstudio.com/items?itemName=Vans.haskero)
 
     Если не хватает кнопочек `Stack Build/Stack Run` - ставьте дополнительно `Haskelly`.
+
+
+## Vim
+
+  - [Vim page on haskell wiki](https://wiki.haskell.org/Vim) - набор общих советов и список основных плагинов
+  - [ghc-mod](https://github.com/eagletmt/ghcmod-vim) - обертка для `ghc-mod`
+  - [hdevtools](https://github.com/bitc/vim-hdevtools) - обертка для `hdevtools`
+
+## NeoVim
+
+  - [haskell-vim](https://github.com/neovimhaskell/haskell-vim) - набор полезных скриптов для NeoVim
 
 [hie]: https://github.com/haskell/haskell-ide-engine
 [hlint]: https://hackage.haskell.org/package/hlint
