@@ -30,6 +30,17 @@
 
 ## VisualStudio Code
 
-- [Haskell IDE Engine][hie]
+- Обязательный минимум
+  - [Haskell Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=justusadam.language-haskell)
+- Полезности
+  - [hlint](https://marketplace.visualstudio.com/items?itemName=lunaryorn.hlint)
+    - требует установки
+      [hlint](https://hackage.haskell.org/package/hlint)
+  - [stylish-haskell](https://marketplace.visualstudio.com/items?itemName=vigoo.stylish-haskell)
+    - требует установки
+      [stylish-haskell](https://hackage.haskell.org/package/stylish-haskell)
+- IDE
+  - [Haskell Language Server](https://marketplace.visualstudio.com/items?itemName=alanz.vscode-hie-server)
+    - требует установки [Haskell IDE Engine][hie]
 
 [hie]: https://github.com/haskell/haskell-ide-engine
