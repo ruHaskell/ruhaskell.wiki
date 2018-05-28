@@ -41,9 +41,17 @@
 - **IDE**
   - [Haskell Language Server](https://marketplace.visualstudio.com/items?itemName=alanz.vscode-hie-server)
     (требует установки [Haskell IDE Engine][hie])
+
   - [Haskelly](https://marketplace.visualstudio.com/items?itemName=UCL.haskelly)
-    Смотрите раздел `Installation` в документации. `stack-run` лучше установить не через `stack`, а из другого [репозитория](https://github.com/andrevdm/stack-run), где исправлены ошибки совместимости с `lts-11.4`. Устанавливается командой `stack install` в папке, куда сделан `git clone`. Не умеет показывать сообщения об ошибках в `Problems`. Это умеет `Haskero`, можно поставить дополнительно.
+
+    Смотрите раздел `Installation` в документации.
+
+    `stack-run` лучше установить не через `stack`, а из другого [репозитория](https://github.com/andrevdm/stack-run), где исправлены ошибки совместимости с `lts-11.4`. Устанавливается командой `stack install` в папке, куда сделан `git clone`.
+
+    Не умеет показывать сообщения об ошибках в `Problems`. Это умеет `Haskero`, можно поставить дополнительно.
+
   - [Haskero](https://marketplace.visualstudio.com/items?itemName=Vans.haskero)
+
     Если не хватает кнопочек `Stack Build/Stack Run` - ставьте дополнительно `Haskelly`.
 
 [hie]: https://github.com/haskell/haskell-ide-engine
