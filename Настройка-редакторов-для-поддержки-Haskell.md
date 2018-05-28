@@ -24,7 +24,10 @@
 
 ## Intellij Idea
 
-- TODO
+- **IDE**
+  - http://haskforce.com/
+  - https://plugins.jetbrains.com/plugin/8258-intellij-haskell
+  - https://rikvdkleij.github.io/intellij-haskell/
 
 ## VisualStudio Code
 
