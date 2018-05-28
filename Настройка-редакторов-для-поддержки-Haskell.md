@@ -1,0 +1,32 @@
+# Настройка редакторов для поддержки Haskell
+
+Для работы с Haskell достаточно текстового редактора и базовых навыков работы в терминале (для запуска компилятора и интерактивного интерпретатора, например). Но многие задаются вопросом, можно ли получить б*о*льшую поддержку языка в любимом редакторе или среде разработки. Для таковых вопрошающих и создана эта страница.
+
+## Содержание
+
+Редакторы кода и интегрированные среды разработки:
+- [Atom](#atom)
+- [Emacs](#emacs)
+- [Intellij Idea](#intellij-idea)
+- [VisualStudio Code](#visualstudio-code)
+
+## Atom
+
+- [Atom Haskell](https://atom-haskell.github.io/)
+
+## Emacs
+
+- [Haskell mode](https://haskell.github.io/haskell-mode/) - основной "режим", нужен всегда.
+- Расширенная поддержка Haskell с применением внешних программ (выбрать один из вариантов):
+  - [intero](https://commercialhaskell.github.io/intero/)
+  - [Haskell IDE Engine][hie]
+
+## Intellij Idea
+
+- TODO
+
+## VisualStudio Code
+
+- [Haskell IDE Engine][hie]
+
+[hie]: https://github.com/haskell/haskell-ide-engine
