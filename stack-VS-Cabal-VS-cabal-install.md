@@ -1,10 +1,10 @@
-# `stack` VS `cabal` VS `cabal-install`
+# `stack` VS `Cabal` VS `cabal-install`
 
 ## Терминология
 
-### cabal
+### Cabal
 
-[cabal](https://hackage.haskell.org/package/Cabal) - библиотека, использующаяся и в stack, и в cabal-install.
+[Cabal](https://hackage.haskell.org/package/Cabal) - библиотека, использующаяся и в stack, и в cabal-install.
 
 ### cabal-install
 
