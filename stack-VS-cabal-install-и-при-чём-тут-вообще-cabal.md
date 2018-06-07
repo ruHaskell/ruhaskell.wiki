@@ -1,4 +1,4 @@
-# `stack` VS `Cabal` VS `cabal-install`
+# `stack` VS `cabal install` и при чём тут вообще `cabal`?
 
 ## Терминология
 
