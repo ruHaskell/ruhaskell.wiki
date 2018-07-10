@@ -9,6 +9,7 @@
 - [VisualStudio Code](#visualstudio-code)
 - [Vim](#vim)
 - [NeoVim](#neovim)
+- [Sublime Text](#sublime-text)
 
 ## Atom
 
@@ -65,6 +66,11 @@
 ## NeoVim
 
   - [haskell-vim](https://github.com/neovimhaskell/haskell-vim) - набор полезных скриптов для NeoVim
+
+## Sublime Text
+  - Есть привязка к [Haskell IDE Engine][hie]:
+    - Ставим плагин Language Server Protocol, прописываем в настройках этого плагина путь к `hie`/`hie-wrapper` согласно инструкции из README [Haskell IDE Engine][hie]
+    - запускаем `sublime` через стак, чтобы `hie` увидел все нужные пакеты и бинарники, например, в корне проекта `stack exec -- sublime .` ([здесь](../Установка-вспомогательных-программ-для-разработки-на-Haskell-с-помощью-stack) есть более подробное объяснение этого приёма)
 
 [hie]: https://github.com/haskell/haskell-ide-engine
 [hlint]: https://hackage.haskell.org/package/hlint
