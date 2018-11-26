@@ -75,3 +75,7 @@ constraints: bar == 2.1,
 ### cabal.project.freeze файл
 
 Файл создаваемый командой `cabal new-freeze` позволяющий зафиксировать версии библиотек в проекте.
+
+## См. также
+
+* [stack.yaml vs cabal package file](https://docs.haskellstack.org/en/stable/stack_yaml_vs_cabal_package_file/)
