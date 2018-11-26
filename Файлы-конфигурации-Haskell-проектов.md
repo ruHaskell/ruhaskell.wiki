@@ -78,4 +78,5 @@ constraints: bar == 2.1,
 
 ## См. также
 
-* [stack.yaml vs cabal package file](https://docs.haskellstack.org/en/stable/stack_yaml_vs_cabal_package_file/)
+* [stack.yaml vs cabal package file](https://docs.haskellstack.org/en/stable/stack_yaml_vs_cabal_package_file/)  (документация к stack)
+* [Haskell: Build Tools](https://kowainik.github.io/posts/2018-06-21-haskell-build-tools.html) (блог kowainik team)
