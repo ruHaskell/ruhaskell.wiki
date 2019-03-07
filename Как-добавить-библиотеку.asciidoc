@@ -1,0 +1,11 @@
+:toc: macro
+:toc-title:
+:toclevels: 99
+
+# В проект
+
+TODO
+
+# В ghci
+
+TODO
