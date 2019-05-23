@@ -50,7 +50,7 @@
 | instantiated (`fmap` instantiated for `Maybe`) | реализованный |
 | inverse (element) | обратный элемент |
 | isomorphism | изоморфизм |
-| kind | род |
+| kind | вид [лекции Брагилевского]; род; сорт |
 | lazy evaluation | ленивое вычисление |
 | lens | линза |
 | list comprehension and specifiers | формирователь списка и спецификаторы [Виль15] |
