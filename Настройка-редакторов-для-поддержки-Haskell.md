@@ -29,7 +29,7 @@
 
 - **IDE**
   - https://rikvdkleij.github.io/intellij-haskell/
-  - http://haskforce.com/ (не обновлялась с июля 2018)
+  - http://haskforce.com/
 
 ## VisualStudio Code
 
