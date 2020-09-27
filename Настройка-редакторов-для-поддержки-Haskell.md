@@ -61,7 +61,7 @@
 
 ## Haskell for Mac
 
-Отдельный коммерческий проект платной IDE для Haskell: http://haskellformac.com
+Отдельный проект коммерческой среды для Haskell, больше подходящей для изучения языка, чем в качестве IDE для полноценной разработки: http://haskellformac.com
 
 [hie]: https://github.com/haskell/haskell-ide-engine
 [hlint]: https://hackage.haskell.org/package/hlint
