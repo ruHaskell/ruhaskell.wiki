@@ -6,10 +6,11 @@
 - [Atom](#atom)
 - [Emacs](#emacs)
 - [Intellij Idea](#intellij-idea)
-- [VisualStudio Code](#visualstudio-code)
+- [Visual Studio Code](#visual-studio-code)
 - [Vim](#vim)
 - [NeoVim](#neovim)
 - [Sublime Text](#sublime-text)
+- [Haskell for Mac](#haskell-for-mac)
 
 ## Atom
 
@@ -25,37 +26,23 @@
   - [intero](https://commercialhaskell.github.io/intero/)
   - [Haskell IDE Engine][hie]
 
-## Intellij Idea
+## IntelliJ IDEA
 
 - **IDE**
   - https://rikvdkleij.github.io/intellij-haskell/
   - http://haskforce.com/
 
-## VisualStudio Code
+## Visual Studio Code
 
-- **Обязательный минимум**
-  - [Haskell Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=justusadam.language-haskell)
-- **Полезности**
-  - [hlint](https://marketplace.visualstudio.com/items?itemName=lunaryorn.hlint)
-    (требует установки [hlint][])
-  - [stylish-haskell](https://marketplace.visualstudio.com/items?itemName=vigoo.stylish-haskell)
-    (требует установки [stylish-haskell][])
-- **IDE**
-  - [Haskell Language Server](https://marketplace.visualstudio.com/items?itemName=alanz.vscode-hie-server)
-    (требует установки [Haskell IDE Engine][hie])
+После появления официального проекта [haskell-language-server](https://github.com/haskell/haskell-language-server), реализующего интеграцию с редакторами по протоколу LSP, сделать из VSCode IDE для Haskell стало чуть проще:
+1. Первым делом необходимо установить из маркетплейса расширение [Haskell](https://marketplace.visualstudio.com/items?itemName=haskell.haskell), которое в качестве зависимости установит [Haskell Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=justusadam.language-haskell). После открытия любого файла с кодом на Haskell расширение в автоматическом режиме определит системную версию GHC и скачает соответствующий бинарный файл `haskell-language-server-<version>-<os>-<ghc version>` и скрипт `haskell-langugae-server-wrapper-<version>-<os>`.
+2. Для автоформатирования кода можно установить [Ormolu](https://github.com/tweag/ormolu)/[Fourmolu](https://github.com/parsonsmatt/fourmolu), [Brittany](https://github.com/lspitzner/brittany/), [Floskell](https://github.com/ennocramer/floskell) или [Stylish Haskell](https://github.com/jaspervdj/stylish-haskell) — выбрать форматтер можно в настройках VSCode.
+3. По желанию можно установить также [hlint](https://marketplace.visualstudio.com/items?itemName=lunaryorn.hlint)
+    (требует установки [hlint][]).
 
-  - [Haskelly](https://marketplace.visualstudio.com/items?itemName=UCL.haskelly)
+**Решение возможных проблем**
 
-    Смотрите раздел `Installation` в документации.
-
-    `stack-run` лучше установить не через `stack`, а из другого [репозитория](https://github.com/andrevdm/stack-run), где исправлены ошибки совместимости с `lts-11.4`. Устанавливается командой `stack install` в папке, куда сделан `git clone`.
-
-    Не умеет показывать сообщения об ошибках в `Problems`. Это умеет `Haskero`, можно поставить дополнительно.
-
-  - [Haskero](https://marketplace.visualstudio.com/items?itemName=Vans.haskero)
-
-    Если не хватает кнопочек `Stack Build/Stack Run` - ставьте дополнительно `Haskelly`.
-
+Если вдруг по какой-то причине вы замечаете, что в редакторе недоступна функциональность, которая есть в changelog haskell-language-server (вроде Evaluate), то проще всего найти расположение файлов haskell-language-server и haskell-language-server-wrapper, и удалить их. После перезагрузки редактора скачаются файлы из наиболее актуального релиза. 
 
 ## Vim
 
@@ -71,6 +58,10 @@
   - Есть привязка к [Haskell IDE Engine][hie]:
     - Ставим плагин Language Server Protocol, прописываем в настройках этого плагина путь к `hie`/`hie-wrapper` согласно инструкции из README [Haskell IDE Engine][hie]
     - запускаем `sublime` через стак, чтобы `hie` увидел все нужные пакеты и бинарники, например, в корне проекта `stack exec -- sublime .` ([здесь](../Установка-вспомогательных-программ-для-разработки-на-Haskell-с-помощью-stack) есть более подробное объяснение этого приёма)
+
+## Haskell for Mac
+
+Отдельный коммерческий проект платной IDE для Haskell: http://haskellformac.com
 
 [hie]: https://github.com/haskell/haskell-ide-engine
 [hlint]: https://hackage.haskell.org/package/hlint
