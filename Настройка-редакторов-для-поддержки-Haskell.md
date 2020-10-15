@@ -37,8 +37,8 @@
 После появления официального проекта [haskell-language-server](https://github.com/haskell/haskell-language-server), реализующего интеграцию с редакторами по протоколу LSP, сделать из VSCode IDE для Haskell стало чуть проще:
 1. Первым делом необходимо установить из маркетплейса расширение [Haskell](https://marketplace.visualstudio.com/items?itemName=haskell.haskell), которое в качестве зависимости установит [Haskell Syntax Highlighting](https://marketplace.visualstudio.com/items?itemName=justusadam.language-haskell). После открытия любого файла с кодом на Haskell расширение в автоматическом режиме определит системную версию GHC и скачает соответствующий бинарный файл `haskell-language-server-<version>-<os>-<ghc version>` и скрипт `haskell-langugae-server-wrapper-<version>-<os>`.
 2. Для автоформатирования кода можно установить [Ormolu](https://github.com/tweag/ormolu)/[Fourmolu](https://github.com/parsonsmatt/fourmolu), [Brittany](https://github.com/lspitzner/brittany/), [Floskell](https://github.com/ennocramer/floskell) или [Stylish Haskell](https://github.com/jaspervdj/stylish-haskell) — выбрать форматтер можно в настройках VSCode.
-3. По желанию можно установить также [hlint](https://marketplace.visualstudio.com/items?itemName=lunaryorn.hlint)
-    (требует установки [hlint][]).
+3. По желанию можно установить также плагин [hlint](https://marketplace.visualstudio.com/items?itemName=lunaryorn.hlint)
+    (требует установки утилиты [hlint][]).
 
 **Решение возможных проблем**
 
