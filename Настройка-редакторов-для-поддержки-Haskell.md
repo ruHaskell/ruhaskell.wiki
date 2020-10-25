@@ -30,7 +30,7 @@
 ## IntelliJ IDEA
 
 - **IDE**
-  - https://rikvdkleij.github.io/intellij-haskell/
+  - https://rikvdkleij.github.io/intellij-haskell/ (работает только с проектами, созданными с помощью Stack)
   - http://haskforce.com/
 
 ## Visual Studio Code
