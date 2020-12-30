@@ -72,9 +72,13 @@ constraints: bar == 2.1,
              bar +foo -baz
 ```
 
-### cabal.project.freeze файл
+### `cabal.project.freeze`
 
 Файл создаваемый командой `cabal new-freeze` позволяющий зафиксировать версии библиотек в проекте.
+
+### `hie.yaml`
+
+Этот файл подсказывает, чем предпочтительно запускать REPL для использования внутри [Haskell Language Server](https://github.com/haskell/haskell-language-server). Этот файл вам может потребоваться, если HLS не сможет сам угадать, какой файл к какому артефакту (Cabal target) принадлежит. Формат у файла простой, почитать о структуре можно [здесь](https://github.com/mpickering/hie-bios#explicit-configuration).
 
 ## См. также
 
