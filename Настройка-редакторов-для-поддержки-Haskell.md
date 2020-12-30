@@ -23,9 +23,7 @@
 ## Emacs
 
 - [Haskell mode](https://haskell.github.io/haskell-mode/) - основной "режим", нужен всегда.
-- Расширенная поддержка Haskell с применением внешних программ (выбрать один из вариантов):
-  - [intero](https://commercialhaskell.github.io/intero/)
-  - [Haskell IDE Engine][hie]
+- Расширенная поддержка Haskell с применением [Haskell Language Server](https://github.com/haskell/haskell-language-server#using-haskell-language-server-with-emacs)
 
 ## IntelliJ IDEA
 
