@@ -7,3 +7,4 @@
 - [Write Yourself a Scheme in 48 Hours](https://wiki.haskell.org/H-99:_Ninety-Nine_Haskell_Problems), книга про написание интерпретатора языка Scheme с обучением языку Haskell в процессе.
 - [Functional Programming Course](https://github.com/system-f/fp-course), актуальная версия курса NICTA с задачками и тестами для них.
 - [Let's Lens](https://github.com/system-f/lets-lens), набор упражнений по написанию своих линз.
+- [Advent of Code](https://adventofcode.com/2020/events), набор задач разной сложности. Задачи не привязаны к языку, но некоторые из них достаточно сложные, чтобы решать повторно.
