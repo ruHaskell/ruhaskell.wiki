@@ -8,3 +8,4 @@
 - [Functional Programming Course](https://github.com/system-f/fp-course), актуальная версия курса NICTA с задачками и тестами для них.
 - [Let's Lens](https://github.com/system-f/lets-lens), набор упражнений по написанию своих линз.
 - [Advent of Code](https://adventofcode.com/2020/events), набор задач разной сложности. Задачи не привязаны к языку, но некоторые из них достаточно сложные, чтобы решать повторно.
+- [HackerRank: FP domain](https://www.hackerrank.com/domains/fp), набор задач для практики ФП.
