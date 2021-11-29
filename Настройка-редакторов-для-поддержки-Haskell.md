@@ -39,6 +39,8 @@
 3. По желанию можно установить также плагин [hlint](https://marketplace.visualstudio.com/items?itemName=lunaryorn.hlint)
     (требует установки утилиты [hlint][]).
 
+Как вариант, можно использовать [My Personal and Opinionated Haskell VS Code Setup in 2021](https://medium.com/@iandrc/haskell-vs-code-setup-in-2021-6267cc991551) в качестве своеобразного гайда по настройке VS Code.
+
 **Решение возможных проблем**
 
 Если вдруг по какой-то причине вы замечаете, что в редакторе недоступна функциональность, которая есть в changelog haskell-language-server (вроде Evaluate), то проще всего найти расположение файлов haskell-language-server и haskell-language-server-wrapper, и удалить их. После перезагрузки редактора скачаются файлы из наиболее актуального релиза. 
