@@ -1,9 +1,9 @@
 # Книги о Haskell на русском языке
 
-- ["О Haskell по-человечески"](#О-haskell-по-человечески)
-- ["Учебник по Haskell"](#Учебник-по-haskell)
-- ["Изучай Haskell во имя добра!"](#Изучай-haskell-во-имя-добра)
-- ["Программируй на Haskell"](#Программируй-на-haskell)
+- ["О Haskell по-человечески"](https://github.com/ruHaskell/ruhaskell/wiki/Books#О-haskell-по-человечески)
+- ["Учебник по Haskell"](https://github.com/ruHaskell/ruhaskell/wiki/Books#Учебник-по-haskell)
+- ["Изучай Haskell во имя добра!"](https://github.com/ruHaskell/ruhaskell/wiki/Books#Изучай-haskell-во-имя-добра)
+- ["Программируй на Haskell"](https://github.com/ruHaskell/ruhaskell/wiki/Books#Программируй-на-haskell)
 
 ## ["О Haskell по-человечески"](https://www.ohaskell.guide/)
 
