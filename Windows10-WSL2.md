@@ -42,8 +42,8 @@ linuxuser@WINHOST:~$ pwd
 Клонируем внутри линя какую-нибудь репу с гитхаба, допустим получили /home/linuxuser/hid-examples. Переходим в эту директорию и запускаем ``code .`` - команда магически запустит виндовую среду разработки с открытым в ней "Remote-WSL" проектом в папке `\\wsl$\Ubuntu-20.04\home\linuxuser\hid-exmples`.
 
 ```md
-op@MSI:~$ cd hid-examples/
-op@MSI:~/hid-examples$ code .
+linuxuser@WINHOST:~$ cd hid-examples/
+linuxuser@WINHOST:~/hid-examples$ code .
 Updating VS Code Server to version f80445acd5a3dadef24aa209168452a3d97cc326
 Removing previous installation...
 Installing VS Code Server for x64 (f80445acd5a3dadef24aa209168452a3d97cc326)
