@@ -49,7 +49,7 @@ Removing previous installation...
 Installing VS Code Server for x64 (f80445acd5a3dadef24aa209168452a3d97cc326)
 Downloading: 100%
 Unpacking: 100%
-Unpacked 2158 files and folders to /home/op/.vscode-server/bin/f80445acd5a3dadef24aa209168452a3d97cc326.
+Unpacked 2158 files and folders to /home/linuxuser/.vscode-server/bin/f80445acd5a3dadef24aa209168452a3d97cc326.
 ```
 
 Остальная настройка это настройка VSCode на винде: ``сode`` самостоятельно ставит в WSL2 линь необходимые ей агенты в тех версиях, которые ей нужны.
