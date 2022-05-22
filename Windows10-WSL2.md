@@ -72,3 +72,4 @@ Unpacked 2158 files and folders to /home/linuxuser/.vscode-server/bin/f80445acd5
 
 - Графические Run/Debug сейчас не работают.
 
+- Виндузятники, внимание! Многие невнятные ошибки ``cabal build`` проходят сами после того, как вы вспомните об ``apt update`` и его прогоните.
