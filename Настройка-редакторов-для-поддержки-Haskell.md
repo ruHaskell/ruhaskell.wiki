@@ -22,8 +22,12 @@
 
 ## Emacs
 
-- [Haskell mode](https://haskell.github.io/haskell-mode/) - основной "режим", нужен всегда.
-- Расширенная поддержка Haskell с применением [Haskell Language Server](https://github.com/haskell/haskell-language-server#using-haskell-language-server-with-emacs). Сам HLS проще всего установить с помощью [ghcup](https://www.haskell.org/ghcup/)
+- [Haskell mode](https://haskell.github.io/haskell-mode/) - основной "режим", нужен всегда. Часто хватает одного этого пакета. Вы открываете хаскельный модуль, по нажатию клавиш загружаете его в запущенный "в фоне" GHCi и получаете подсветку ошибок, автодополнение, подсказки по типам.
+- Расширенная поддержка Haskell с применением [Haskell Language Server](https://github.com/haskell/haskell-language-server#using-haskell-language-server-with-emacs). Сам HLS проще всего установить с помощью [ghcup](https://www.haskell.org/ghcup/).
+
+Поддержка language servers как таковых обеспечивается одним из следующих пакетов (выбрать любой один!):
+- [lsp-mode](https://github.com/emacs-lsp/lsp-mode), всплывающие окошки, посветка символа под курсором, всё включено по умолчанию, возможно потребуется отключить лишнее :)
+- [eglot](https://github.com/joaotavora/eglot), более "спокойная" реализация, использует в основном встроенные в Emacs возможности и привычные для пользователей Emacs паттерны, вроде показа типа выражения в mini-buffer, а не в виде вспплывающего окна.
 
 ## IntelliJ IDEA
 
