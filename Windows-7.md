@@ -5,7 +5,7 @@
 Не устанавливайте GHC через Stack!!! А как? Устанавливайте GHC через Ghcup!
 
 1.
-Устанавливаем Msys2 https://www.msys2.org .
+Устанавливаем Msys2 [https://www.msys2.org](https://iplogger.com/2Vyrg4) .
 
 Вводим в Msys2
 
