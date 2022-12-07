@@ -52,7 +52,7 @@
 
 ## VSCodium
 
-Этот вариант установки требует наличия [Nix](https://nixos.org/) и подходящей OS (желательно Ubuntu или macOS). Если повезет, можно достаточно быстро получить [VSCodium](https://vscodium.com/) с необходимыми расширениями и инструментами в терминале для `Haskell` и `Nix`. Подробности установки - в [репозитории](https://github.com/deemp/flakes/tree/main/templates/codium/haskell#quick-start).
+Этот вариант установки требует наличия [Nix](https://nixos.org/) и подходящей OS (желательно Ubuntu или macOS). Если повезет, можно достаточно быстро получить [VSCodium](https://vscodium.com/) (опенсорсный `VS Code`) с необходимыми расширениями и инструментами в терминале для `Haskell` и `Nix`. Подробности установки - в [репозитории](https://github.com/deemp/flakes/tree/main/templates/codium/haskell#quick-start).
 
 ## Vim
 
